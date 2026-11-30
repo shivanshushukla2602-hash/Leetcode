@@ -184,6 +184,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0002-add-two-numbers) |
+| [0024-swap-nodes-in-pairs](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0203-remove-linked-list-elements) |
@@ -196,6 +197,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0002-add-two-numbers) |
+| [0024-swap-nodes-in-pairs](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0206-reverse-linked-list) |
