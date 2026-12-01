@@ -184,6 +184,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
@@ -205,6 +206,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0234-palindrome-linked-list) |
