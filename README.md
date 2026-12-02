@@ -16,6 +16,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0098-validate-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0669-trim-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0669-trim-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -61,6 +62,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -87,6 +89,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -161,6 +164,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -179,6 +183,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Linked List
 |  |
@@ -290,6 +295,7 @@
 | ------- |
 | [0078-subsets](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 ## Trie
 |  |
 | ------- |
