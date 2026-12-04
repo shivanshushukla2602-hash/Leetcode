@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0669-trim-a-binary-search-tree) |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0669-trim-a-binary-search-tree) |
@@ -35,6 +37,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0669-trim-a-binary-search-tree) |
@@ -140,6 +143,7 @@
 | [0020-valid-parentheses](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0020-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
+| [0145-binary-tree-postorder-traversal](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0234-palindrome-linked-list) |
