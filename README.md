@@ -195,6 +195,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Linked List
@@ -274,6 +275,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2390-removing-stars-from-a-string](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -340,4 +342,8 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
