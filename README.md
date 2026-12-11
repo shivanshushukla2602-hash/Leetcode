@@ -198,6 +198,7 @@
 | [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Linked List
 |  |
 | ------- |
@@ -346,4 +347,17 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
+| [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
