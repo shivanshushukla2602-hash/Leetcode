@@ -87,6 +87,7 @@
 | [2233-maximum-product-after-k-increments](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -186,6 +187,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1748-sum-of-unique-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Ordered Set
 |  |
 | ------- |
@@ -199,6 +201,7 @@
 | [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Linked List
 |  |
 | ------- |
@@ -293,6 +296,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [1748-sum-of-unique-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Greedy
 |  |
 | ------- |
@@ -348,6 +352,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Enumeration
 |  |
 | ------- |
