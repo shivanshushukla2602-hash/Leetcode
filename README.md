@@ -202,6 +202,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Linked List
 |  |
 | ------- |
@@ -353,6 +354,7 @@
 | [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Enumeration
 |  |
 | ------- |
