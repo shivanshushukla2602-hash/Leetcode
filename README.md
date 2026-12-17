@@ -201,6 +201,7 @@
 | [0258-add-digits](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -265,6 +266,7 @@
 | [0085-maximal-rectangle](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
 ## Matrix
 |  |
 | ------- |
@@ -369,4 +371,16 @@
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2427-number-of-common-factors) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
