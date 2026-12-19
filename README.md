@@ -89,6 +89,7 @@
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -111,6 +112,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -189,6 +191,7 @@
 | [1748-sum-of-unique-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Ordered Set
 |  |
 | ------- |
@@ -313,6 +316,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2233-maximum-product-after-k-increments](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Backtracking
 |  |
 | ------- |
