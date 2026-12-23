@@ -79,6 +79,7 @@
 | [0739-daily-temperatures](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1019-next-greater-node-in-linked-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1046-last-stone-weight](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -106,6 +107,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -312,6 +314,7 @@
 | [0055-jump-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2233-maximum-product-after-k-increments](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/2233-maximum-product-after-k-increments) |
