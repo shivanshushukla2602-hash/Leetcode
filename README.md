@@ -74,6 +74,7 @@
 | [0347-top-k-frequent-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0455-assign-cookies](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0692-top-k-frequent-words) |
@@ -105,6 +106,7 @@
 | [0347-top-k-frequent-elements](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0692-top-k-frequent-words](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -247,6 +249,7 @@
 | [0086-partition-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0455-assign-cookies](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Queue
 |  |
@@ -316,6 +319,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0135-candy) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0455-assign-cookies](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0455-assign-cookies) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1338-reduce-array-size-to-the-half](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
@@ -392,4 +396,8 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/1025-divisor-game) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/shivanshushukla2602-hash/Leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
