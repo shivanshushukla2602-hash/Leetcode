@@ -10,8 +10,11 @@ public:
             if(s[p2] >= g[p1]){
                 count++;
                 p1++;
+                p2++;
             }
-            p2++;
+            else{
+                p2++;
+            }
         }
 
         return count;
